@@ -1,0 +1,42 @@
+{
+  "name": "urokgame",
+  "productName": "Урок за партой",
+  "version": "1.0.0",
+  "description": "3D игра Урок за партой",
+  "main": "main.js",
+  "scripts": {
+    "dist": "electron-builder --win nsis"
+  },
+  "author": "Матвей",
+  "license": "ISC",
+  "type": "commonjs",
+  "build": {
+    "appId": "com.matvey.urokzapartoy",
+    "productName": "Урок за партой",
+    "files": [
+      "main.js",
+      "index.html.html",
+      "package.json",
+      "icon.ico",
+      "throw.mp3"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Урок за партой",
+      "installerIcon": "icon.ico",
+      "uninstallerIcon": "icon.ico"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.6.2",
+    "electron-builder": "^26.18.0",
+    "electron-packager": "^17.1.2"
+  }
+}
